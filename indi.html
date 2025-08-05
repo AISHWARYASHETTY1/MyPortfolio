@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0 maximum-scale=1.0, user-scalable=no"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+
+    <title>Aishwarya-Developer Portfolio</title>
+    <!-- In HEAD -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bungee&family=Poppins:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style></style>
+    <script
+      type="module"
+      src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"
+    ></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="left">
+          <img src="logo.png" alt="Logo" class="logo-icon" />
+          <span class="brand-name">Aishwarya Manohar</span>
+        </div>
+        <div class="right">
+          <ul>
+            <li><a href="#firstSection">Home</a></li>
+            <li><a href="#secondSection">About</a></li>
+            <li><a href="#thirdSection">Services</a></li>
+            <li><a href="#fourthSection">Projects</a></li>
+            <li><a href="#lastSection">Contact Me</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="firstSection" id="firstSection">
+        <div class="leftSection">
+          <div class="glow-line"></div>
+          <div class="text-content">
+            <div class="name">
+              Hi, I'm <span class="purple">Aishwarya</span>
+            </div>
+            <div>and I am a Web Developer</div>
+            <span id="element"></span>
+            <div class="buttons">
+              <a href="AISHWARYA_M_NIE.pdf" download=""
+                ><button class="btn">Resume</button></a
+              >
+              <a href="https://github.com/AISHWARYASHETTY1"
+                ><button class="btn">GitHub</button></a
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="rightSection">
+          <img
+            src="cartoon-woman-working-on-computer-desk-modern-office-3d-girl-home-lamp-cute-blue-free-png.webp"
+            alt="3D Female Web Developer"
+            class="hero-img"
+          />
+          <div class="dialog-box">👋 Welcome to my portfolio</div>
+        </div>
+      </section>
+      <hr />
+      <section class="secondSection" id="secondSection">
+        <span class="text-grey">What I have done so far</span>
+        <h1>Work Experience.</h1>
+
+        <div class="timeline">
+          <div class="container left" data-aos="fade-right">
+            <div class="circle">
+              <img src="Logo_Cognizant.png" alt="Company 1" />
+            </div>
+            <div class="content">
+              <h4>Programmer Trainee</h4>
+              <h5>Cognizant Technology Solutions</h5>
+              <ul>
+                <li>Worked on web apps using Java, JavaScript, and MySQL.</li>
+                <li>
+                  Handled debugging, code reviews, and UI logic integration.
+                </li>
+                <li>
+                  Collaborated with teams on feature development and issue
+                  resolution.
+                </li>
+              </ul>
+              <p>May 2022 – Aug 2022</p>
+            </div>
+          </div>
+
+          <div class="container right" data-aos="fade-left">
+            <div class="circle">
+              <img src="artsy-logo.png" alt="Cognizant" />
+            </div>
+            <div class="content">
+              <h3>AI Engineer Trainee (Intern)</h3>
+              <h4>Artsy Technologies</h4>
+              <ul>
+                <li>
+                  Built a role-based ERP chatbot using Python, Streamlit, and
+                  Excel.
+                </li>
+                <li>Used fuzzy matching and regex for query processing.</li>
+                <li>
+                  Designed a simple, real-time chat interface for students,
+                  parents, and admins.
+                </li>
+              </ul>
+              <p>2023 – Present</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <hr />
+
+      <section class="thirdSection" id="thirdSection">
+        <p class="text-grey">My Tech stack</p>
+        <h1 class="title">Services.</h1>
+        <div class="cube-container">
+          <model-viewer
+            class="cubes"
+            src="jav.glb"
+            alt="java"
+            camera-controls
+            auto-rotate
+            shadow-intensity="1"
+          ></model-viewer>
+          <model-viewer
+            class="cubes"
+            src="javaScript.glb"
+            alt="javaScript"
+            camera-controls
+            auto-rotate
+            shadow-intensity="1"
+          ></model-viewer>
+          <model-viewer
+            class="cubes"
+            src="html.glb"
+            alt="java"
+            camera-controls
+            auto-rotate
+            shadow-intensity="1"
+          ></model-viewer>
+          <model-viewer
+            class="cubes"
+            src="css.glb"
+            alt="java"
+            camera-controls
+            auto-rotate
+            shadow-intensity="1"
+          ></model-viewer>
+          <model-viewer
+            class="cubes"
+            src="spring.glb"
+            alt="java"
+            camera-controls
+            auto-rotate
+            shadow-intensity="1"
+          ></model-viewer>
+        </div>
+        <div class="second-cube">
+          <model-viewer
+            class="cubes"
+            src="react.glb"
+            alt="java"
+            camera-controls
+            auto-rotate
+            shadow-intensity="1"
+          ></model-viewer>
+
+          <model-viewer
+            class="cubes"
+            src="node.glb"
+            alt="java"
+            camera-controls
+            auto-rotate
+            shadow-intensity="1"
+          ></model-viewer>
+          <model-viewer
+            class="cubes"
+            src="rest.glb"
+            alt="java"
+            camera-controls
+            auto-rotate
+            shadow-intensity="1"
+          ></model-viewer>
+          <model-viewer
+            class="cubes"
+            src="hibernate.glb"
+            alt="java"
+            camera-controls
+            auto-rotate
+            shadow-intensity="1"
+          ></model-viewer>
+        </div>
+      </section>
+      <hr />
+      <section class="fourthSection" id="fourthSection">
+        <div>
+          <div class="wtf">
+            <p class="text-grey">My Work</p>
+            <h1 class="title2">Projects.</h1>
+          </div>
+          <div class="projects-container">
+            <section class="card">
+              <div class="inner">
+                <img
+                  src="chatbot.png"
+                  alt="ML Based chatbot"
+                  class="slide-images"
+                />
+                <div class="contects">
+                  <h1>ML Based Chatbot for ERP Systems</h1>
+                  <p>
+                    Built a multi-role chatbot using Python and Streamlit to
+                    handle queries from students, parents, admin, and library
+                    staff. It uses Excel datasets, fuzzy matching, and ML-based
+                    intent classification for natural language input. The system
+                    features dynamic query routing, modular logic, and a
+                    user-friendly interface, serving as the core of my AI
+                    internship project.
+                  </p>
+                </div>
+              </div>
+            </section>
+            <section class="card">
+              <div class="inner">
+                <img
+                  src="trip_mapper.png"
+                  alt="Trip Mapper"
+                  class="slide-images"
+                />
+                <div class="contects">
+                  <h1>Trip Mapper</h1>
+                  <p>
+                    Trip Mapper is an intelligent travel planning tool that
+                    helps users map out personalized itineraries based on their
+                    preferences, budget, and time constraints. It suggests
+                    destinations, routes, accommodations, and activities using
+                    real-time data and location-based intelligence. Designed for
+                    seamless use, it simplifies trip planning with an
+                    interactive UI and dynamic recommendations.
+                  </p>
+                </div>
+              </div>
+            </section>
+            <section class="card">
+              <div class="inner">
+                <img
+                  src="gesture_mouse.jpeg"
+                  alt="Gesture"
+                  class="slide-images"
+                />
+                <div class="contects">
+                  <h1>AI Gesture Controller Virtual Mouse</h1>
+                  <p>
+                    Built a multi-role chatbot using Python and Streamlit to
+                    handle queries from students, parents, admin, and library
+                    staff. It uses Excel datasets, fuzzy matching, and ML-based
+                    intent classification for natural language input. The system
+                    features dynamic query routing, modular logic, and a
+                    user-friendly interface, serving as the core of my AI
+                    internship project.
+                  </p>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+      </section>
+      <hr />
+      <section class="lastSection" id="lastSection">
+        <div class="footer">
+          <video autoplay loop muted plays-inline class="backVideo">
+            <source src="digitalearth.mp4" type="video/mp4" />
+          </video>
+          <div class="form-container">
+            <p class="text-grey">Get in touch</p>
+            <h1>Contact Me.</h1>
+            <form action="/send-email" method="POST" id="contactForm">
+              <input type="text" name="name" placeholder="Your Name" required />
+              <input
+                type="email"
+                name="email"
+                placeholder="Your Email"
+                required
+              />
+              <textarea
+                placeholder="Your Message"
+                name="message"
+                required
+              ></textarea>
+              <button type="submit">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  </body>
+</html>
